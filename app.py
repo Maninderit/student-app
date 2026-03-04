@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
-   return "CloudAN Classes Manual build running with AWS EC2 & Docker🚀"
+   return "CloudAN Classes Successfully create and deploy the ci/cd pipeline🚀"
 
 
 if __name__ == "__main__":
